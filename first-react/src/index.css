@@ -1,0 +1,12 @@
+body{
+  color: aqua;
+  background-color: black;
+}
+button{
+  width: 80px;
+  height: 20px;
+  background-color: black;
+  color: red;
+  border: 2px solid greenyellow;
+  border-radius: 4px;
+}
